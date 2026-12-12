@@ -89,17 +89,30 @@ Everything profiled for University of Groningen is published on APIs.io rather t
 
 Each property below is a page on APIs.io carrying the machine-readable artifact and what it says.
 
-#### JSON Schema (2)
+#### Agentic access (1)
+
+Which operations an agent can call, which act, and which need a human in the loop.
+
+- [University of Groningen Agentic Access](https://apis.io/agentic-access/university-of-groningen/university-of-groningen-agentic-access/)
+
+#### JSON Schema (8)
 
 The data models the API reads and writes.
 
+- [AcademicYear](https://apis.io/schemas/university-of-groningen/university-of-groningen-academic-year/)
+- [Course](https://apis.io/schemas/university-of-groningen/university-of-groningen-course/)
+- [CourseSummary](https://apis.io/schemas/university-of-groningen/university-of-groningen-course-summary/)
 - [Ocasys Course](https://apis.io/schemas/university-of-groningen/university-of-groningen-ocasys-course/)
 - [Ocasys Degree Programme](https://apis.io/schemas/university-of-groningen/university-of-groningen-ocasys-program/)
+- [Option](https://apis.io/schemas/university-of-groningen/university-of-groningen-option/)
+- [OrganizationalUnit](https://apis.io/schemas/university-of-groningen/university-of-groningen-organizational-unit/)
+- [Program](https://apis.io/schemas/university-of-groningen/university-of-groningen-program/)
 
-#### JSON-LD (1)
+#### JSON-LD (2)
 
 Linked-data contexts for the provider's vocabulary.
 
+- [University Of Groningen Context](https://apis.io/jsonld/university-of-groningen/university-of-groningen-context/)
 - [University Of Groningen Course Context](https://apis.io/jsonld/university-of-groningen/university-of-groningen-course-context/)
 
 #### Vocabulary (1)
@@ -112,43 +125,44 @@ The provider's domain terms, defined.
 
 Example requests and responses.
 
-- [University Of Groningen Ocasys Course Search Example](https://apis.io/examples/university-of-groningen/university-of-groningen-ocasys-course-search-example/)
-- [University Of Groningen Ocasys Faculties Example](https://apis.io/examples/university-of-groningen/university-of-groningen-ocasys-faculties-example/)
-- [University Of Groningen Ocasys Get Course Example](https://apis.io/examples/university-of-groningen/university-of-groningen-ocasys-get-course-example/)
-- [University Of Groningen Ocasys Problem Detail Example](https://apis.io/examples/university-of-groningen/university-of-groningen-ocasys-problem-detail-example/)
-- [University Of Groningen Ocasys Program Search Example](https://apis.io/examples/university-of-groningen/university-of-groningen-ocasys-program-search-example/)
+- [University of Groningen Ocasys Course Search Example](https://apis.io/examples/university-of-groningen/university-of-groningen-ocasys-course-search-example/)
+- [University of Groningen Ocasys Faculties Example](https://apis.io/examples/university-of-groningen/university-of-groningen-ocasys-faculties-example/)
+- [University of Groningen Ocasys Get Course Example](https://apis.io/examples/university-of-groningen/university-of-groningen-ocasys-get-course-example/)
+- [University of Groningen Ocasys Problem Detail Example](https://apis.io/examples/university-of-groningen/university-of-groningen-ocasys-problem-detail-example/)
+- [University of Groningen Ocasys Program Search Example](https://apis.io/examples/university-of-groningen/university-of-groningen-ocasys-program-search-example/)
 
-#### Governance rules (1)
+#### Governance rules (2)
 
 Spectral rulesets for the provider's contracts.
 
 - [University of Groningen — course catalog rules](https://apis.io/rules/university-of-groningen/university-of-groningen-course-catalog-rules/)
+- [University of Groningen API Rules](https://apis.io/rules/university-of-groningen/university-of-groningen-rules/)
 
 #### Security (3)
 
 Authentication, trust centre, and vulnerability disclosure.
 
-- [University Of Groningen Authentication](https://apis.io/security/university-of-groningen/university-of-groningen-authentication/)
-- [University Of Groningen Domain Security](https://apis.io/security/university-of-groningen/university-of-groningen-domain-security/)
-- [University Of Groningen Vulnerability Disclosure](https://apis.io/security/university-of-groningen/university-of-groningen-vulnerability-disclosure/)
+- [University of Groningen Authentication](https://apis.io/security/university-of-groningen/university-of-groningen-authentication/)
+- [University of Groningen Domain Security](https://apis.io/security/university-of-groningen/university-of-groningen-domain-security/)
+- [University of Groningen Vulnerability Disclosure](https://apis.io/security/university-of-groningen/university-of-groningen-vulnerability-disclosure/)
 
 #### Plans and pricing (1)
 
 Published plans, tiers and prices.
 
-- [University Of Groningen Plans Pricing](https://apis.io/plans/university-of-groningen/university-of-groningen-plans-pricing/)
+- [University of Groningen Plans Pricing](https://apis.io/plans/university-of-groningen/university-of-groningen-plans-pricing/)
 
 #### Rate limits (1)
 
 Published request limits.
 
-- [University Of Groningen Rate Limits](https://apis.io/rate-limits/university-of-groningen/university-of-groningen-rate-limits/)
+- [University of Groningen Rate Limits](https://apis.io/rate-limits/university-of-groningen/university-of-groningen-rate-limits/)
 
 #### FinOps (1)
 
 What the API costs to run, by operation.
 
-- [University Of Groningen Finops](https://apis.io/finops/university-of-groningen/university-of-groningen-finops/)
+- [University of Groningen Finops](https://apis.io/finops/university-of-groningen/university-of-groningen-finops/)
 
 ## Where to find this API
 
@@ -158,24 +172,25 @@ Links to the company's own pages. This repository publishes no copy of their spe
 - [Documentation](https://wiki.hpc.rug.nl/)
 - [Support](https://www.rug.nl/society-business/center-for-information-technology/support/)
 - [Blog](https://www.rug.nl/about-ug/latest-news/news/latest-rug-news!rss)
+- [Security](https://www.rug.nl/about-ug/policy-and-strategy/privacy-and-security-at-the-ug/responsible-disclosure)
 - [Terms of service](https://www.rug.nl/info/disclaimer-copyright)
 - [Privacy policy](https://www.rug.nl/privacy)
 - [GitHub](https://github.com/rijksuniversiteit-groningen)
 
 ## API Evangelist rating
 
-**Kin Score 36.0** — thin · rubric 0.24.0 · scored 2026-10-17
+**Kin Score 40.7** — developing · rubric 0.30.0 · scored 2026-12-05
 
 | Facet | Score |
 |---|---|
-| Discoverability | 71.4 |
-| Contract quality | 48.7 |
+| Discoverability | 66.1 |
+| Contract quality | 60.7 |
 | Contract governance | 21.2 |
-| Operational transparency | 10.5 |
+| Operational transparency | 19.0 |
 | Developer ergonomics | 28.6 |
-| Access clarity | 26.3 |
+| Access clarity | 31.9 |
 
-**Agent readiness 21.6** — agent-aware
+**Agent readiness 28.1** — agent-aware
 
 | Agent-readiness dimension | Result |
 |---|---|
@@ -185,7 +200,7 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | MCP Server | — |
 | Auth Clarity | bearer (partial credit) |
 | Idempotency | na |
-| Error Semantics | — |
+| Error Semantics | verified |
 | OpenAPI Examples | partial |
 | Rate Limit Signal | derived (partial credit) |
 | Event Surface Described | — |
@@ -198,6 +213,13 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | Protected Resource Metadata | — |
 | Dynamic Client Registration | — |
 | Agentic Commerce | — |
+| Pagination Ratio | — |
+| Operation Distinctiveness | distinct |
+| MCP Tool Quality | na |
+| Onboarding Descriptor | — |
+| Dns Aid Index | na |
+| Markdown Negotiation | na |
+| Unattended Agent Grants | na |
 
 **Regulatory alignment 30.4** — Education & Research
 
